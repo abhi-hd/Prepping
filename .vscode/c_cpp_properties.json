@@ -4,18 +4,17 @@
             "name": "Mac",
             "includePath": [
                 "${workspaceFolder}/**",
-                "/usr/local/include",
-                "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1",
-                "/Library/Developer/CommandLineTools/usr/lib/clang/16/include",
-                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
-                "/Library/Developer/CommandLineTools/usr/include",
-                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
             ],
             "defines": [],
             "cStandard": "c17",
-            "cppStandard": "c++17",
+            "cppStandard": "c++20",
             "intelliSenseMode": "macos-clang-arm64",
-            "compilerPath": "/opt/homebrew/bin/g++-14"
+            "compilerPath": "/opt/homebrew/bin/g++-16",
+            "compilerArgs": [
+                "-isysroot",
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+            ]
         }
     ],
     "version": 4
